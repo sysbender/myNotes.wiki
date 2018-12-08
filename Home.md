@@ -1,30 +1,30 @@
-Welcome to the myNotes wiki!
+# Welcome to the myNotes wiki!
 
-** infrastructure
+## infrastructure
 * vagrant 
 * kvm
 * docker
 
 
-* script
-** dos batch, 
-** ant
-** groovy
+## script
+* dos batch, 
+* ant
+* groovy
 
 
-* cm
-** ansible
+## cm
+* ansible
 
-* version control
-** svn
-** git
-
-
-* test tool
-** sikulix
-** selenium
-
-* java
+## version control
+* svn
+* git
 
 
-* python 
+## test tool
+* sikulix
+* selenium
+
+## java
+
+
+## python 
