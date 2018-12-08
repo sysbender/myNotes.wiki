@@ -1,5 +1,6 @@
 Welcome to the myNotes wiki!
 
+* infrastructure
 ** vagrant 
 ** kvm
 ** docker
@@ -13,6 +14,10 @@ Welcome to the myNotes wiki!
 
 * cm
 ** ansible
+
+* version control
+** svn
+** git
 
 
 * test tool
