@@ -1,9 +1,9 @@
 Welcome to the myNotes wiki!
 
-* infrastructure
-** vagrant 
-** kvm
-** docker
+** infrastructure
+* vagrant 
+* kvm
+* docker
 
 
 * script
