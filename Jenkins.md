@@ -47,6 +47,17 @@ apt-get install iptables-persistent –y
 * command
 * service
 
+
+# configure jobs
+## create free style project
+* pull git repo
+## trigger job automatically : 
+* poll scm, 
+* webhook - build when a change is pushed to github
+1. install github plugin
+1. configure system > Github servers > convert login to token > 
+* send email notification
+
 ## multiple node
 # plugins
 
