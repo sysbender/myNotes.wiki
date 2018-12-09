@@ -12,7 +12,8 @@
 Hudson
 * what is  
 1. - CI - continuous integration -  Develop, test
-1. CD - CI + stage + production
+1. CD - continuous delivery - CI + stage + manual deployment
+1. Continuous deployment - all automatically
 * setup - prerequisite , install , start, accessing
 * configure 
 * SCM - git, maven, 
