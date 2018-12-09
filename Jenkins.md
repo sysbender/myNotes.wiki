@@ -10,7 +10,9 @@
 #  what is jenkins
 
 Hudson
-* what is  - CI - continuous integration
+* what is  
+1. - CI - continuous integration -  Develop, test
+1. CD - CI + stage + production
 * setup - prerequisite , install , start, accessing
 * configure 
 * SCM - git, maven, 
