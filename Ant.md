@@ -11,11 +11,22 @@ ant - another neat tool
 1. log
 1. deploy ftp
 
-# install
+## install
 1. install JDK and set JAVA_HOME
 1. ANT_HOME -  setx ANT_HOME C:\myProgram\apache-ant-1.9.13 /m
 1. path - setx PATH "%ANT_HOME%\bin;%PATH% /m
 
 
-## command  
+## command  line 
 ant -version
+
+
+## build.xml
+* project - name, basedir, default
+* target - name, description, depends, 
+* property - name , value 
+* ${name}
+* mkdir - dir
+* delete - dir
+* javac - srcdir, destdir
+* jar - destfile, basedir, manifest
