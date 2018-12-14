@@ -1,0 +1,21 @@
+
+ant - another neat tool
+# intro to ant
+* 
+1. compiling
+1. file management
+1. jar war ear
+1. cvs
+1. junit testing
+1. email
+1. log
+1. deploy ftp
+
+# install
+1. install JDK and set JAVA_HOME
+1. ANT_HOME -  setx ANT_HOME C:\myProgram\apache-ant-1.9.13 /m
+1. path - setx PATH "%ANT_HOME%\bin;%PATH% /m
+
+
+## command  
+ant -version
