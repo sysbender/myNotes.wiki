@@ -2,7 +2,7 @@
 ant - another neat tool
 # reference 
 * macrodef -  https://devblogspot.wordpress.com/
-
+* ant os-specific - https://stackoverflow.com/questions/4520572/different-targets-on-different-os-with-ant
 
 # intro to ant
 * 
