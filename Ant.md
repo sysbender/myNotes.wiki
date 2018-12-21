@@ -4,11 +4,18 @@ ant - another neat tool
 * macrodef -  https://devblogspot.wordpress.com/
 * ant os-specific - https://stackoverflow.com/questions/4520572/different-targets-on-different-os-with-ant
 
+## best practice
+* ant samples - https://wiki.apache.org/ant/AntSampleFiles
+
+
 ## ant scripting
 * jython and groovy for ant script - http://www.pycs.net/users/0000177/stories/11.html
 
 * extending ant - http://people.apache.org/~stevel/slides/extending_ant.pdf
 * scripting ant with jython and javascript - https://javaranch.com/journal/2003/12/ScriptingAnt.html
+* jython and ant - http://johnfsoddssodds.blogspot.com/2011/05/apache-ant-scripting-and-jython.html
+
+
 # intro to ant
 * 
 1. compiling
