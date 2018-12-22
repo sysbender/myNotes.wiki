@@ -152,6 +152,28 @@ ArrayList<String> copied = new ArrayList<>(friends);
 String[] names = friends.toArray(new String[0]);
 
 //Array Algorithms
+Arrays and Collections class has 
+Collections.fill(), Arrays.fill(),  
+Collections.sort(), Arrays.sort(),
+Arrays.toString(), 
+Collections.reverse()
+Collections.shuffle()
+
+// not true Multidimensional arrays
+int[][] ={
+{1，2，3}，
+{4，5，6}，
+{7，8，9}
+}
+
+Arrays.deepToString(triangle);
+
+// variable arguments
+public static double average(double... values)
+// type with ... is actual an array; must be the last argument; can pass an array; use it as array in the method body
+
+
+
 
 
 
