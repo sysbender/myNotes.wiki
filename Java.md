@@ -9,3 +9,127 @@ Java se 9 for the impatient
 1. String - unicode code points in the UTF16 encoding
 1. System.out, Scanner in System.in
 1. Array and Collection
+
+```
+// comment - single line, multiple line, java doc /** */
+// constant
+// in a class
+public static final PrintStream out
+// in a method
+final int DAYS_PER_WEEK = 7;
+// enumerated type
+enum Weekday { MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY};
+
+//operator
+
+Math class:
+floorMod(position + adjustment， 12)
+pow(), sqrt(), PI, E,
+avoid overflow- addExact, subtractExact, incrementExact, decrementExact, negateExact
+unsigned - compareUnsigned, divideUnsigned, remainderUnsigned
+
+StrictMath class:
+
+number type conversion : double, float, long , int
+legal but may lose info : int -> float, long ->float/double
+
+cast : int n =(int) 3.14  // discuss fractional part
+Math.round()
+Math.toIntExact()  // exception occurs when can not convert long to int
+
+// relational and logical  operator
+shortcut  circuit
+the condition operator ? :  
+
+bitwise operator
+and & , or |,  xor ^ , flips all bit ~
+bit shift : left <<, extends the sign bit into the top bits >>, fill the top bits with zero >>>
+
+big number - can compute the result accurately
+BigInteger n = BitInteger.valueof(123L); // from long
+BigInteger k = new BigInteger("123"); // from string
+2.0-1.1
+BigDecimal.valueOf(2,0).subtract(BigDecimal.valueOf(11,1))
+
+concatenate - 
+'age is' + 3 
+String.join(", ","Peter" ,"Mary"); // 1st argument is the separator string
+StringBuilder class: 
+.append("something"); 
+.toString()
+
+substring(begin, end+1)
+String[] result = names.split(separator)
+
+.equals // compare string
+.equalsIgnoreCase("")
+"first".compareTo("second") // return the difference of the first letter not match
+"something"== null // test null
+
+convert between number and string
+Integer.toString(n, radix)
+n +""
+Integer.paserInt()
+Double.ParseDouble()
+
+string class: is immutable
+startWith(), endsWith, contains
+indexOf, lastIndexOf
+replace(old,new)
+toUpperCase, toLowerCase
+trim()
+
+CharSequence, String, StringBuilder
+
+unicode : 
+ UTF-16,
+str.charAt(i), str.length() 
+then 21bit unicode
+int codePoint = str.codePointAt(str.offsetByCodePoints(0,i));
+int length = str.codePointCount(0, str.length());
+
+//io , java.util.Scanner
+Scanner in = new Scanner(System.in);
+.next() , hasNext() //read a word
+.nextLine() , hasNext()
+.nextInt(), hasNextInt()
+.nextDouble(), hasNextDouble()
+
+// read password
+Console console =System.Console();
+String username = console.readline("User name:");
+char[] pass = console.readPassword("Password: ");
+
+//redirect to file
+java myclass < from.txt > to.txt
+
+// formatted output
+System.out.
+println, print, 
+printf("%8.2f", 1/3.0);
+
+//control flow
+switch - 
+number, string, enumeration
+, break; falls through to the next alternative
+
+break ; 
+break label; //labelled break;
+continue;
+
+// arrays and array lists
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+```
