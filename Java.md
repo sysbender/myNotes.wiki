@@ -119,6 +119,42 @@ continue;
 
 // arrays and array lists
 
+for each type, there is a corresponding array type.
+int[], double[], 
+String[] names= new String[100];
+//if not assigned, array elements are filled with default value, null for object
+int[] primes = {2,3,5,7};
+primes = new int[] {17,19,23, 29,31};
+array.length
+// int mynumbers[];  c-like , is legal, not recommanded
+
+ArrayList in java.util is a generic class. using the diamond syntax
+no initializer syntax for array lists.
+new ArrayList<String>(List.of("a","b","c"));
+arraylist.size();
+methods - add, remove, get, set
+
+primitive class can not be used with Generic classes.
+use the corresponding wrapper class instead:
+Integer, Byte, Short, Long, Character, Float, Double, Boolean
+ArrayList<Integer> numbers = new ArrayList<>();
+numbers.add(42); // autoboxing
+int first = numbers.get(0); //auto unboxing
+// conversion between primitive types and wrappers is transparent, except for comparison must use .equals , not ==
+
+//enhanced for loop
+for(int n : numbers)
+//clone array
+int copied = Arrays.copyOf(primes, primes.length);
+// clone array list
+ArrayList<String> copied = new ArrayList<>(friends);
+//copy array list to array
+String[] names = friends.toArray(new String[0]);
+
+//Array Algorithms
+
+
+
 
 
 
