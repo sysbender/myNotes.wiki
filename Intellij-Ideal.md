@@ -13,3 +13,9 @@
 * get help - Ctrl+Q
 * specify java online document url - >File > Other settings > Structure for new Projects > SDKs > Documents Paths > Specify URLs 
 * get - shift + F1
+
+
+## code editor
+* search - ctrl+F , F3(next), shift+F3 (previous)
+* replace - ctrl+R
+* refector(rename) - refactor>rename shift+F6
