@@ -1,8 +1,8 @@
 # ref
 
 
-python crash - https://www.youtube.com/watch?v=f79MRyMsjrQ
-learn pthon in 1 hour - https://www.youtube.com/watch?v=xLovcfIugy8
+* python crash - https://www.youtube.com/watch?v=f79MRyMsjrQ
+* learn pthon in 1 hour - https://www.youtube.com/watch?v=xLovcfIugy8
 
 
 # installation 
