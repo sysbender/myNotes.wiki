@@ -13,3 +13,4 @@ camelCase and snake_case
 1. slice notation - [start:stop:step]
 * print formating
 '{a} is b'.format(a=username,b=nickname)
+'the price is {:.2f}'.format(price)
