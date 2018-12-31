@@ -1,5 +1,11 @@
 # ref
+* quick reference - http://rgruet.free.fr/#QuickRef
 
+
+* object-oriented python -http://www.informit.com/articles/article.aspx?p=2145968
+* python for experienced programmer - http://www.informit.com/authors/bio/1c05d137-caad-4c2b-9b9a-ef58bb1a56d3
+
+* learn X in Y minutes - https://learnxinyminutes.com/docs/python3/
 
 * python crash - https://www.youtube.com/watch?v=f79MRyMsjrQ
 * learn pthon in 1 hour - https://www.youtube.com/watch?v=xLovcfIugy8
