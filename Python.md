@@ -31,15 +31,12 @@
 
 camelCase and snake_case
 
-## string - 
-1. double/single quote, 
-1. indexing/reverse indexing [], 
-1. slice notation - [start:stop:step]
-
+## string
+* double/single quote, 
+* indexing/reverse indexing [], 
+* slice notation - [start:stop:step]
 * upper(), lower(), capitalize(), title(), strip()
 * split(), 
-
-
 * print formating
-'{a} is b'.format(a=username,b=nickname)
-'the price is {:.2f}'.format(price)
+1. '{a} is b'.format(a=username,b=nickname)
+1. 'the price is {:.2f}'.format(price)
