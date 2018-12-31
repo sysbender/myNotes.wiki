@@ -40,3 +40,20 @@ camelCase and snake_case
 * print formating
 1. '{a} is b'.format(a=username,b=nickname)
 1. 'the price is {:.2f}'.format(price)
+
+## flow control
+`
+if 
+elif
+else
+
+while 
+
+for x in range(0,11)
+`
+## list - is different from JAVA
+
+`
+mylist = []
+mylist.append('sth')
+`
