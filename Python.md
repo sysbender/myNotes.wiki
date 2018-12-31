@@ -16,17 +16,30 @@
 * mit - https://www.youtube.com/watch?v=ytpJdnlu9ug&list=PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA
 
 
-# installation 
+## installation 
 * Anaconda
 
-# data type
-* integer
-* floating point
+## data type
+* String
+* Integer/Int
+* Float
+* Boolean
+
+## python Notation
+* an indent tells the compiler that you are in a statement
+* any indented lines below the colon is considered part of the same statement, like brackets in Java 
+
 camelCase and snake_case
-* string - 
+
+## string - 
 1. double/single quote, 
 1. indexing/reverse indexing [], 
 1. slice notation - [start:stop:step]
+
+* upper(), lower(), capitalize(), title(), strip()
+* split(), 
+
+
 * print formating
 '{a} is b'.format(a=username,b=nickname)
 'the price is {:.2f}'.format(price)
