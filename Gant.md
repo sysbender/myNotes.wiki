@@ -1,7 +1,19 @@
 
 A Groovy-based build system that uses Ant tasks, but no XML.
 
- javaworld - https://www.javaworld.com/article/2077831/open-source-tools/groovy-power-automated-builds-with-gant.html
+* javaworld - https://www.javaworld.com/article/2077831/open-source-tools/groovy-power-automated-builds-with-gant.html
+* IBM - https://www.ibm.com/developerworks/java/tutorials/j-gant/j-gant-pdf.pdf
+ 
+# installation
+1. install groovy
+* download groovy , unzip, 
+* add bin directory to the path, 
+* create GROOVY_HOME that points to the groovy path
+
+1. install Gant
+* download and unzip
+* run install.groovy - copy 3 jar(gant, ivy, maven-ant) in the lib and 2 script to GROOVY_HOME
+
 
 
 # basic concept
