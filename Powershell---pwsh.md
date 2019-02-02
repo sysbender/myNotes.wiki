@@ -4,7 +4,22 @@ master class
 
 Get-Process note* | Select-Object -Property name , @{name='procid'; expression={$_.id}}
 
+# put powershell to work
 
+## pipeline
+
+## objects
+
+## parameter binding
+
+
+## formatting system
+
+## background jobs
+
+
+
+# other
 crash
 
 get-process | get-member
@@ -21,3 +36,5 @@ Get-Process | Where-Object { $_.Handles -gt 1000}  | Select-Object -Property han
 * out-printer
 * out-gridView
 * Out-Null
+
+
