@@ -12,6 +12,22 @@ Get-Process note* | Select-Object -Property name , @{name='procid'; expression={
 * properties - read only, modifiable, exposed via parameters, 
 * methods - can do , can do to the object, use parameters, exposed via cmdlets, 
 
+###  action
+select-object, 
+sort-object, 
+group-object, 
+where-object, 
+measure-object
+
+get-member : all the property and method
+
+```
+Get-Vegetable | select-object -First 1 -Property *
+```
+
+
+
+
 
 ## parameter binding
 
