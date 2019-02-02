@@ -9,6 +9,9 @@ Get-Process note* | Select-Object -Property name , @{name='procid'; expression={
 ## pipeline
 
 ## objects
+* properties - read only, modifiable, exposed via parameters, 
+* methods - can do , can do to the object, use parameters, exposed via cmdlets, 
+
 
 ## parameter binding
 
