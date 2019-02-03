@@ -88,6 +88,45 @@ foreach($n in $numbers) {}
 ## background jobs
 
 
+# script
+
+## parameter
+
+```
+
+Param(
+[string]$LogName,
+[string]$ComputerName = $env:computername,
+
+)
+```
+
+## array
+```
+$arr = @()   # create an empty array
+$arr += 100   # add an item
+$arr = 1, 2, 3  # literal
+$arr is [array]  # test type
+$arr.count   # count
+$arr[0]   # first
+$arr[-1] #last
+```
+
+
+## hashtable, dictionary
+```
+$hash = @{Name="jeff"; Version=$PSVersionTable.PSVersion}
+
+# ordered hashtable
+
+# splatting
+$params = @{
+Computername = 'server01'
+Verbose = $True
+}
+Get-CimInstance @params   # use @ to refer
+```
+
 
 # other
 crash
