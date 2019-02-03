@@ -128,6 +128,16 @@ Get-CimInstance @params   # use @ to refer
 ```
 
 
+## string
+
+```
+$s.length
+$s.ToUpper()
+$s.Substring.OverloadDefinitions
+
+
+```
+
 # other
 crash
 
