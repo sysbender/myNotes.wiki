@@ -57,3 +57,17 @@ for x in range(0,11)
 mylist = []
 mylist.append('sth')
 `
+
+
+
+
+# oop
+
+## __init__
+private or magic method - 
+Object.attribute lookup hierarchy
+1. the instance
+1. the class
+1. any class from which this class inherits
+
+
