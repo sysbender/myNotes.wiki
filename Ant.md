@@ -3,7 +3,7 @@ ant - another neat tool
 # reference 
 * macrodef -  https://devblogspot.wordpress.com/
 * ant os-specific - https://stackoverflow.com/questions/4520572/different-targets-on-different-os-with-ant
-
+* Object-Oriented Ant Scripts for the Enterprise - https://www.oracle.com/technetwork/server-storage/ts-4166-159429.pdf
 ## best practice
 * ant samples - https://wiki.apache.org/ant/AntSampleFiles
 
