@@ -46,3 +46,14 @@ ant -version
 * delete - dir
 * javac - srcdir, destdir
 * jar - destfile, basedir, manifest
+
+# antunit
+Tests are specified via ResourceCollections.
+All targets whose name starts with "test" (but not if the name is "test" exactly) are considered test cases.(setUp, tearDown,suiteSetUp, suiteTearDown )
+Each test target is run in a fresh Ant project
+So in a build file with targets setUp, tearDown, test1 and test2, antunit will run two Ant builds. One will run the targets setUp, test1 and tearDown (in that order), the other one will run setUp, test2 and tearDown. 
+
+## AntUnitListeners
+
+## LogCapturer 
+
