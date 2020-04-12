@@ -70,4 +70,10 @@ Object.attribute lookup hierarchy
 1. the class
 1. any class from which this class inherits
 
+# pytest
+## monkeypatch
+https://www.youtube.com/watch?v=sZMOJ9SLJf4
+
+is a fixture.
+
 
