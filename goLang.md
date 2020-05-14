@@ -8,8 +8,8 @@ goworkspace
 * bin
 * src
 ** github.com
-***sysbender
-****go_project1
+*** sysbender
+**** go_project1
 * pkg
 
  
