@@ -3,7 +3,7 @@
 # go cli
 
 # go workspace
-```
+ 
 goworkspace
 * bin
 * src
@@ -12,4 +12,4 @@ goworkspace
 ****go_project1
 * pkg
 
-```
+ 
