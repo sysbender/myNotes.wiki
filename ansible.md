@@ -5,12 +5,10 @@
 3. install python3
 4. install ansible as a normal user
 5. try ansible
-`
+```
 # create inventory file , ssh access through key
 [example]
 ip or hostname
 
-`
-`
-test
-`
+```
+ 
