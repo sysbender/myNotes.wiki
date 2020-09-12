@@ -1,5 +1,9 @@
-#  vagrant 101 - by DevOps Journey
+#   reference
+vagrant 101 - by DevOps Journey
+vagrant configuration - by Alex Braunton
 
+
+# start Vagrant
 building and managing VM
 
 ```
@@ -11,3 +15,29 @@ end
 
 
 ```
+
+
+# network
+
+1. create a empty folder
+2. vigrant init
+3. vagrant reload
+
+
+## port forwarding
+
+```
+config.vm.box = ""
+config.vm.network "forwarded_port" , guest : 80, host: 8888
+
+```
+
+## dynamic IP address
+```
+config.vm.network "private_network", type: "dhcp"
+```
+## static IP address
+
+
+
+
