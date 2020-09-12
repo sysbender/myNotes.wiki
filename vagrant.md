@@ -38,6 +38,18 @@ config.vm.network "private_network", type: "dhcp"
 ```
 ## static IP address
 
+# multi-machine
+
+```
+config.vm.define "web1" do |web1|
+  web1.vm.box = "ubuntu/trusty64"
+end
+
+config.vm.define "web2" do |web2|
+  web2.vm.box = "ubuntu/trusty64"
+end
+
+```
 
 
 
