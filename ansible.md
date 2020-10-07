@@ -12,3 +12,15 @@ ip or hostname
 
 ```
  
+
+# Ansible for the Windows Admin by Jeremy Murrah
+
+## Terminology
+* task 
+* play = task + hosts
+* playbook = plays
+* hosts/inventory = machines
+* vars/facts = variables - stored in a file or retrieved from a host
+* list - in json/yaml, array in powershell
+* dictionary - in json/yamal = hashtable in powershell
+　
