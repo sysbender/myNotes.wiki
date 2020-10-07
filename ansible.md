@@ -24,3 +24,14 @@ ip or hostname
 * list - in json/yaml, array in powershell
 * dictionary - in json/yamal = hashtable in powershell
 　
+
+## ansible-playbook command line
+
+```
+ansible-playbook [options] playbook.yml 
+--step : confirmation before each task
+--limit : ignore inventory file/group , against specified machines
+-v(vvvv) : 
+-e : extra variable individially or @filename
+--check : run but won't make any change
+```
