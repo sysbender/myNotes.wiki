@@ -26,7 +26,11 @@ virtual GPU
 * place ESXi into maintenance mode.
 * install update from ssh/cli : esxcli software vib install -v /vmfs/volumes/DS_EVO500G/software/NVIDIA-vGPU-kepler-VMware_ESXi_6.5_Host_Driver_367.134-1OEM.650.0.0.4598673.vib 
 * run : nvidia-smi
-
+### install vcenter
+download VCSA 6.5 update 3 : VMware-VCSA-all-6.5.0-14020092
+unzip and run installer.
+create VM and then use the default SSO setup.
+log into Vsphere management site: vcenter65:5480 
 
 
 
