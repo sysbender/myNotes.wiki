@@ -20,4 +20,16 @@ virtual GPU
 ## ESXi 
 6.5 U3 with Lenovo custom ISO
 
+### install grid manager on ESXi
+* download and unzip grid K2 driver from NVIDIA.
+* upload the rib file to ESXI datastore/folder.
+* place ESXi into maintenance mode.
+* install update from ssh/cli : esxcli software vib install -v /vmfs/volumes/DS_EVO500G/software/NVIDIA-vGPU-kepler-VMware_ESXi_6.5_Host_Driver_367.134-1OEM.650.0.0.4598673.vib 
+* run : nvidia-smi
+
+
+
+
+ 
+
 
