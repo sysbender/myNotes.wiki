@@ -18,7 +18,17 @@ Get-Process note* | Select-Object -Property name , @{name='procid'; expression={
 ```shell
 $psitme or $_ - is the current object
 list all 
-get-process notepad | format
+# get all available property
+get-process notepad | format-list *    
+#select property
+get-process notepad | select-object name, id
+
+# sort
+get-process | sort-object cpu
+#filter
+get-process | where-object {$_.cpu -gt 50}
+get-childitem -path $HOME | Where-object {$_.length -gt 300KB}
+
 
 ```
 
