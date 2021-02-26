@@ -15,7 +15,7 @@ Get-Process note* | Select-Object -Property name , @{name='procid'; expression={
 ## pipeline
 
 
-```
+```shell
 $psitme or $_ - is the current object
 list all 
 get-process notepad | format
