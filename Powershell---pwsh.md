@@ -27,6 +27,7 @@ get-process notepad | select-object name, id
 get-process | sort-object cpu
 #filter
 get-process | where-object {$_.cpu -gt 50}
+# filter home file with size
 get-childitem -path $HOME | Where-object {$_.length -gt 300KB}
 
 
