@@ -4,6 +4,30 @@ master class
 
 Get-Process note* | Select-Object -Property name , @{name='procid'; expression={$_.id}}
 
+# techThoughts
+
+##basic command
+* get-command
+* get-help
+* get-member
+* get-module
+
+## pipeline
+
+
+```
+$psitme or $_ - is the current object
+list all 
+get-process notepad | format
+
+```
+
+
+
+
+
+
+
 # put powershell to work
 
 
@@ -22,7 +46,7 @@ measure-object
 get-member : list all the property and method
 
 ```
-Get-Vegetable | select-object -First 1 -Property *
+Get-Vegetable | select-object -First 1 -P# ## ### roperty *
 
 Get-Vegetable | select-object -Property Name -Unique
 
