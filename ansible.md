@@ -59,5 +59,32 @@ def main():
 ansible will generate code from that template:
 about 1600 lines code, copy to the target system, execute it.
 
+* argument_spec is a dict, and get populated by the parameter provided in YAML file.
 
+has three parameters:
+1. argument_spec= dict(),
+   ```
+      mandatory_var = dict(required = True),
+      mandatory_var_not_logged = dict(required =True, no_log = True )
+      mandatory_var_with_3_options = dict(choices=[1,2,3])
+      optional_var1=dict(),
+      optional_var2=dict(),
+      optional_var3=dict(),
+      optional_var_with_default=dict( default='blaar),
+      optional_var_with_type_check=dict(required=True, type='bool'),
+      optional_var_with_alias=dict(required=True, aliases=['whatever']),
+   ```
+'''
+   
+- name: Test Module Development
+  hosts: localhost
+  gather_facts: False
+  tasks:
+  - name: Test Module
+    test_module:
+      mandatory_var: value1
+'''
+2. required_one_of = [[]],
+3. mutually_exclusive = [[]]
+```
 
