@@ -11,6 +11,7 @@
 ip or hostname
 
 ```
+pip3 install ansible
  
 
 # Ansible for the Windows Admin by Jeremy Murrah
@@ -35,3 +36,28 @@ ansible-playbook [options] playbook.yml
 -e : extra variable individially or @filename
 --check : run but won't make any change
 ```
+
+ # module development
+## module search path
+* module name  - test_module.py or test_module.sh or test_module.what
+* search path - 
+1. env var : ANSIBLE_LIBRARY; 
+2. command line option : --module-path
+3. "./library"
+
+* boilerplate 
+```
+def main():
+  module = AnsibleModule(
+    argument_spec = dict( input = dict(required=True) , ),
+    supports_check_mode = False
+  )
+  from ansible.module_utils.basic import *
+  main()
+
+```
+ansible will generate code from that template:
+about 1600 lines code, copy to the target system, execute it.
+
+
+
