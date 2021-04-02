@@ -87,7 +87,7 @@ has three parameters:
 2. required_one_of = [[]],
 3. mutually_exclusive = [[]]
 
-
+# ansible ad-hoc
 ```
 
 * get parameter
@@ -100,3 +100,46 @@ ansible-doc -t connection -l
 ansible -m copy -a "src=/etc/hosts dest=/tmp/hosts" --check --diff localhost
 
 ```
+
+# ansible playbook
+
+## format
+```
+# two layer:
+---   # indicator start of yaml
+-     # list symbol
+play  # layer 1
+task  # layer 2
+
+```
+
+example
+
+```
+#playbook.ymml
+hosts: localhost
+tasks:
+- copy:
+    src: "/etc/hosts"
+    dest: "/tmp/hosts"
+```
+* short hand - put them in one line
+```
+#playbook.ymml
+hosts: localhost
+tasks:
+- copy:    src: "/etc/hosts"    dest: "/tmp/hosts"
+```
+
+ansible-playbook playbook.yml
+
+```
+---
+
+- name: this is the first playbook
+  gather_facts: no
+  hosts: localhost
+  tasks:
+  - copy: src="/etc/hosts" dest="/tmp/hosts"
+```
+
