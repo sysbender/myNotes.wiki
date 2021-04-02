@@ -74,7 +74,7 @@ has three parameters:
       optional_var_with_type_check=dict(required=True, type='bool'),
       optional_var_with_alias=dict(required=True, aliases=['whatever']),
    ```
-'''
+```
    
 - name: Test Module Development
   hosts: localhost
@@ -83,19 +83,20 @@ has three parameters:
   - name: Test Module
     test_module:
       mandatory_var: value1
-'''
+```
 2. required_one_of = [[]],
 3. mutually_exclusive = [[]]
+
+
 ```
 
 * get parameter
 
 # ansible-doc
 
-`
 # list connection
 ansible-doc -t connection -l
 # module-name args
-ansible -m copy -a "src=/etc/hosts dest=/tmp/hosts" localhost
+ansible -m copy -a "src=/etc/hosts dest=/tmp/hosts" --check --diff localhost
 
-`
+```
