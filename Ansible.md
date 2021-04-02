@@ -92,10 +92,10 @@ has three parameters:
 
 # ansible-doc
 
-```
+`
 # list connection
 ansible-doc -t connection -l
 # module-name args
 ansible -m copy -a "src=/etc/hosts dest=/tmp/hosts" localhost
 
-```
+`
