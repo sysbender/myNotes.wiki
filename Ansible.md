@@ -1,4 +1,4 @@
-#  install ansible
+#  install Ansible
 
 1. enable wsl on windows 10
 2. install centos (download centos 7), create user, add to wheel (sudoers), groupinstall desktop
@@ -90,4 +90,12 @@ has three parameters:
 
 * get parameter
 
+# ansible-doc
 
+```
+# list connection
+ansible-doc -t connection -l
+# module-name args
+ansible -m copy -a "src=/etc/hosts dest=/tmp/hosts" localhost
+
+```
