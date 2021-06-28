@@ -6,6 +6,9 @@
 * https://muralibala.gitbooks.io/cloudbees-certified-jenkins-engineer-2017/content/references.html
 * 
 * jenkins as code - https://github.com/devtail/jenkins-as-code
+* windows 
+https://dev.solita.fi/episerver/2017/11/21/Installing-Jenkins-with-PowerShell-DSC.html
+https://dscottraynsford.wordpress.com/2016/04/14/install-jenkins-on-windows-server-core-part-1/
 
 
 #  what is jenkins
