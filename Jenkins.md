@@ -5,6 +5,7 @@
 * study notes - http://www.selikoff.net/wp-content/uploads/2016/02/Study-Notes.docx
 * https://muralibala.gitbooks.io/cloudbees-certified-jenkins-engineer-2017/content/references.html
 * 
+* jenkins as code - https://github.com/devtail/jenkins-as-code
 
 
 #  what is jenkins
