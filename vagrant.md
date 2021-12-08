@@ -16,6 +16,11 @@ end
 
 ```
 
+windows 20h2
+
+```
+https://software-download.microsoft.com/db/Win10_20H2_English_x64.iso?t=fc67fc05-2fdc-4ed7-9f77-a47cf489e4a2&e=1639048579&h=302325407c003ca1e0024ec7ca2d9669
+```
 
 # network
 
