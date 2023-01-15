@@ -13,3 +13,13 @@ compression - DTX1 - dtx type 1
 ### create first material
 input of the material
 
+# material master training
+
+## architecture 
+
+### pixel shaders and HLSL
+
+material render using Pixel shader and vertex shader
+
+
+shader permutations
