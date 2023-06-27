@@ -11,6 +11,8 @@ yocto
 https://www.linkedin.com/pulse/getting-started-embedded-linux-yocto-project-building-ahmed-kassem
 
 # embedded
+https://www.bilibili.com/video/BV1PJ411m79y/?spm_id_from=333.788.recommend_more_video.-1
+
 
 https://jensd.be/1126/linux/cross-compiling-for-arm-or-aarch64-on-debian-or-ubuntu
 `arch64-linux-gnu-gcc helloworld.c -o helloworld-aarch64 -static`
