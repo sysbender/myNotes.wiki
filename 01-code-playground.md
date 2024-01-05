@@ -11,3 +11,6 @@ https://github.com/nalgeon/codapi-js/blob/main/docs/browser-only.md#python
 
 https://github.com/nalgeon/codapi-js
 
+##  playground app
+
+https://github.com/agneym/playground
