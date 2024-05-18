@@ -1,7 +1,7 @@
 stack
 * select master switch - lower mac, or high priority
 
-` show switch
+``` show switch
 switch 2 priority 2 # (1-15)
 reload
 
@@ -20,11 +20,11 @@ write erase
 show startup-config  # make sure no config
 
 
-`
+```
 
 ether channel 
 
-`
+```
 show etherchannel summary
 
-`
+```
