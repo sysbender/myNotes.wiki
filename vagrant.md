@@ -56,5 +56,7 @@ end
 
 ```
 
+## hyperv box
+tar cvzf t.box ./t/*
 
 
